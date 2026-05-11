@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    color: #DC99F3;
+  margin-top: 40px;  
+}
+
+.q{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+    justify-content: start;
+    margin: 20px;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.a{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+    justify-content: end;
+     margin: 20px;
+}
+
+.tenna{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.z{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+    justify-content: center;
+     margin: 20px;
+}
+
+.kost{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px; 
+}
+
+.w{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+  justify-content: space-between;
+   margin: 20px;
+}
+
+.sans{
+     width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px; 
+}
+
+.s{
+     display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+  justify-content: space-around;
+   margin: 20px;
+}
+
+.savior{
+     width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px; 
+}
+
+.x{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+    gap: 10px;
+    border: 3px solid #DC99F3;
+    border-radius: 15px;
+    width: 800px;
+  justify-content: space-evenly;
+   margin: 20px;
+}
+
+.andayn{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px; 
+}
+
+
+
